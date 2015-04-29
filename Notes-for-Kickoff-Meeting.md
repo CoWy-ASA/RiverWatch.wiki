@@ -6,11 +6,12 @@
 4. Logistics of working on project.  How do I do something?
 5. (Optional) A demonstration of working with github and Rstudio with Project data.
 
-### Notes
+#### Notes
 
 1.  USGS Flow data
 
 For the most part - we don't have flow data.  Measuring instream flow is relatively difficult and requires expensive equipment, therefore it is not feasible for volunteers to collect this information.  However; water quality is definitely influenced by flow rates.  Therefore we might want to grab some USGS flow data to augment our analysis.
+
 2.  Stream Order - See email from Karl.
 
 3.  Data structure
