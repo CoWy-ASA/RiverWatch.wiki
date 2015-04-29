@@ -21,9 +21,9 @@ tidyR
 
 ### Statistics Questions/ Issues
 
-Trends analysis across inconsistent time frames
-Where segments are under-sampled?
-Upstream to downstream trends
+Trends analysis across inconsistent time frames  
+Where segments are under-sampled?  
+Upstream to downstream trends  
 
 
 
