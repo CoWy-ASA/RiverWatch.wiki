@@ -15,6 +15,6 @@ For the most part - we don't have flow data.  Measuring instream flow is relativ
 2.  Stream Order - See email from Karl.
 
 3.  Data structure
-* Structure
-* dplyr
-* tidyR
+* * Structure
+* * dplyr
+* * tidyR
