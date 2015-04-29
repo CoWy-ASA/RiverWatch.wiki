@@ -3,7 +3,7 @@ From Karl - Regarding Stream Segment Ordering
 Michaela Johnson, who is the resident guru on GIS and has worked for the Water Resources Division of the USGS, suggested the stream number, which is described at 
 [http://en.wikipedia.org/wiki/Strahler_number](http://en.wikipedia.org/wiki/Strahler_number)
 Another thing that might be helpful is the watershed boundary data set, which is available at
-[http://www.nrcs.usda.gov/wps/portal/nrcs/main/national/water/watersheds/dataset/]([http://www.nrcs.usda.gov/wps/portal/nrcs/main/national/water/watersheds/dataset/])
+[http://www.nrcs.usda.gov/wps/portal/nrcs/main/national/water/watersheds/dataset/](http://www.nrcs.usda.gov/wps/portal/nrcs/main/national/water/watersheds/dataset/)
 
 Good luck!
 
