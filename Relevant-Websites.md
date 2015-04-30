@@ -4,6 +4,10 @@ The following websites might be relevant.
 
 [Colorado Data Sharing Network](http://www.coloradowaterdata.org/)
 
+### Stream Standards
+
 [CDPHE Stream Standards](https://www.colorado.gov/pacific/cdphe/water-quality-control-commission-regulations )
 
 See page 23 for Roaring Fork Standards
+
+[Explanation of Terms] (https://www.colorado.gov/pacific/sites/default/files/33_2014%2812%29.pdf).  This includes discussion of table value standards (TVS) and temperature criteria.
