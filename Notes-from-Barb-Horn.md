@@ -16,11 +16,13 @@ Google water quality report card and you get some for Chesapeake Bay and other a
 
 Attached is an example of a SIMPLE watershed report, one we used to develop the process--it is only a few stations and a few samples---we have some that have 20 years of data..but just so you can get an idea of the report---vs the excel analyses spreadsheet behind it. 
 
-12/18/2014
+**These documents are in the repo - mjp**
+
+### 12/18/2014
 
 The only point I would add is the RW data is also available via the CO Monitoring Council's Data Sharing Network ,which uses the same platform as STORET---AWQMS and WQX --water quality exchange.  The CDSN---is a Colorado centric database and has a tool kit that goes w/ it based on some principals (like free ware), that include a Google map to locate sites, a GIS ARCHIMS application that can be used on line or downloaded for advance work that includes and exceedance mapping tool (put in exceedance for a toxic and get stations that qualify), data download queries, options and summary statics. The tool kit offers much more than STORET outputs and that is why it exists, in addition to the fact few groups push their data up to STORET but will put it in CDSN. 
 
-12/16/2014
+### 12/16/2014
 
 Sure, valid url to RW website...(but not great download abilities), [http://cpw.state.co.us/aboutus/Pages/RiverWatch.aspx](http://cpw.state.co.us/aboutus/Pages/RiverWatch.aspx), go to data view, etc.
 
@@ -62,22 +64,3 @@ Thanks,
 Matt
 720-936-2048
 
-### Barb's Response 12/18
-
-
-
-Re: Data for Good/ Riverwatch Data
-Horn - DNR, Barb   12/18/14   
-To: Matt Pocernich Cc: ryan
-
-Matt, I think this is a fine summary.  Hello Ryan. 
-
-The only point I would add is the RW data is also available via the CO Monitoring Council's Data Sharing Network ,which uses the same platform as STORET---AWQMS and WQX --water quality exchange.  The CDSN---is a Colorado centric database and has a tool kit that goes w/ it based on some principals (like free ware), that include a Google map to locate sites, a GIS ARCHIMS application that can be used on line or downloaded for advance work that includes and exceedance mapping tool (put in exceedance for a toxic and get stations that qualify), data download queries, options and summary statics. The tool kit offers much more than STORET outputs and that is why it exists, in addition to the fact few groups push their data up to STORET but will put it in CDSN. 
-
-Our site visit season (we visit each group and test them each year, 140 groups statewide) is full on so I and Michaela (our contract program manager) are on the road a fair bit in Jan and Feb. Site visits stop end of Feb.   
-
-Thanks and have a great holiday.  
-
-Barb
-
-    
